@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Ecommerce_Shop-main\\Ecommerce_Shop.PL\\wwwroot\\images\\5e7d465f-f9ab-4924-9997-809b09286624.jpeg",
+      "PackagePath": "staticwebassets\\images\\5e7d465f-f9ab-4924-9997-809b09286624.jpeg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Ecommerce_Shop.PL.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Ecommerce_Shop.PL.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Ecommerce_Shop.PL.props",
+      "PackagePath": "build\\Ecommerce_Shop.PL.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Ecommerce_Shop.PL.props",
+      "PackagePath": "buildMultiTargeting\\Ecommerce_Shop.PL.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Ecommerce_Shop.PL.props",
+      "PackagePath": "buildTransitive\\Ecommerce_Shop.PL.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
